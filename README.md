@@ -8,3 +8,9 @@ The purpose of this project is to develop a set of foundational information secu
 
 ## Approach
 I used SANS policy templates as guidance to develop foundational security policies tailored to the organization's needs.
+
+- [Acceptable Use Policy](Acceptable%20Use%20Policy.docx)
+- [Access Control Policy](Access%20Control%20Policy.docx)
+- [Data Classification Policy](Data%20Classification%20Policy.docx)
+- [Incident Response Policy](Incident%20Response%20Policy.docx)
+- [Third-Party Vendor Security Policy](Third%20Party%20Vendor%20Security%20Policy.docx)
