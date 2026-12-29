@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-Maple Trust Financial Services (MTFS) is a fictional financial institution with 100 employees. The organization was growing and so the amount of business data it handled. However there was no consistent security baseline, therefore practices varied and this increased Data Protection and compliance Risks.
+Maple Trust Financial Services (MTFS) is a fictional financial institution with 100 employees. The organization was growing and so was the amount of business data it handled. However, there was no consistent security baseline. Therefore practices varied and this increased Data Protection and compliance Risks.
 
 The purpose of this project is to develop a set of foundational information security policies to support the protection customer information, manage security risks, set clear requirements for employees, third party vendors and support regulatory compliance.
 
@@ -14,3 +14,7 @@ I used SANS policy templates as guidance to develop foundational security polici
 - [Data Classification Policy](Data%20Classification%20Policy.docx)
 - [Incident Response Policy](Incident%20Response%20Policy.docx)
 - [Third-Party Vendor Security Policy](Third%20Party%20Vendor%20Security%20Policy.docx)
+
+## Outcome
+
+Together, these policies provided a consistent security baseline for MTFS. They set clear expectations for protecting customer information, managing access and vendors, and responding to security incidents. This supports more consistent management of data breach and compliance risks.
